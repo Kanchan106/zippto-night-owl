@@ -1,4 +1,3 @@
-
 # Python virtual environment
 .venv/
 
@@ -15,6 +14,15 @@ __pycache__/
 
 # Environment variables and secrets
 .env
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Logs and test/cache files
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
 # Operating system files
 .DS_Store
