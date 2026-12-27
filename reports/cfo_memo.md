@@ -32,7 +32,7 @@ Compared with control:
 
 The experiment indicates higher ordering activity, but the additional activity did not translate into better contribution economics.
 
-### Finding 3 — Night operations have additional service and refund risks
+### Finding 3 — Finding 3 — Night operations have weaker refund and contribution economics
 
 - Night on-time delivery: 80.31%.
 - Day on-time delivery: 66.58%.

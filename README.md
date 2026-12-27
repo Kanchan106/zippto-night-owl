@@ -34,6 +34,7 @@ The objective is to understand whether increased night-order activity translates
 
 - Python
 - SQL
+- DuckDB
 - Pandas
 - Streamlit
 - Plotly
@@ -41,7 +42,7 @@ The objective is to understand whether increased night-order activity translates
 
 ## 4. Key Findings
 
-### Overall Business Performance
+### Overall Post-Launch Performance
 
 | Metric | Result |
 |---|---:|
@@ -141,6 +142,8 @@ streamlit run dashboard/app.py
 The dashboard will open in your browser.
 
 ## 9. Data Preparation
+
+**SQL Analysis Requirements:** The SQL analysis script (`run_sql.py`) requires the original raw and processed datasets in the expected `data/raw/` and `data/processed/` directories. These source datasets are not included in the GitHub repository.
 
 The script `dashboard/prepare_dashboard_data.py` prepares aggregated datasets for the dashboard.
 
